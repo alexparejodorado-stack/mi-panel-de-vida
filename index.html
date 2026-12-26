@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Mi panel de vida ha cambiado de dirección</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://mipaneldevida.web.app/">
+<link rel="icon" type="image/png" href="icono-192.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14213D">
+<style>
+:root{--bg:#fff;--ink:#111B30;--ink2:#566179;--rule:#DDE3ED;--link:#2650C4;--hb:#14213D;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#111A2D;--ink:#E8ECF5;--ink2:#9BA7BF;--rule:#222E47;--link:#93B4FF;--hb:#17264A;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
+header{background:var(--hb);color:#fff;padding:calc(20px + env(safe-area-inset-top,0px)) 20px 26px}
+header>div{max-width:680px;margin:0 auto}
+main{max-width:720px;margin:0 auto}
+header a{color:#C7D5F5}
+h1{margin:14px 0 4px;font-size:30px;line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+header p{margin:0;color:#B4C0DA}
+main{padding:28px 20px calc(56px + env(safe-area-inset-bottom,0px))}
+h2{margin:36px 0 6px;font-size:20px;line-height:1.3}
+h3{margin:20px 0 2px;font-size:16px}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin:5px 0}
+main a{color:var(--link)}
+a:focus-visible{outline:2px solid #F2B84B;outline-offset:3px}
+.clave{margin:0;padding:0 0 22px;list-style:none;border-bottom:1px solid var(--rule)}
+.clave li{margin:9px 0}
+
+.b{display:inline-block;font-family:inherit;font-size:16px;line-height:1.3;font-weight:600;padding:13px 20px;border:0;border-radius:8px;background:var(--hb);color:#fff!important;text-decoration:none;cursor:pointer;margin:6px 0 14px}
+.lk{font:inherit;padding:10px 0;border:0;background:none;color:var(--link);text-decoration:underline;cursor:pointer}
+@media(prefers-color-scheme:dark){.b{background:#8DB0FF;color:#0B1424!important}}
+[hidden]{display:none}
+</style></head><body>
+<header><div><h1>Mi panel de vida ha cambiado de dirección</h1><p>Ahora está en mipaneldevida.web.app</p></div></header>
+<main>
+<div id="nada"><p>La app es la misma. Guarda la dirección nueva y, si la tenías en la pantalla de inicio, añádela otra vez desde allí.</p><a class="b" href="https://mipaneldevida.web.app/">Ir a la nueva dirección</a></div>
+<div id="cuenta" hidden><p>Tus datos están en tu cuenta. Entra en la dirección nueva como siempre y los verás allí.</p><a class="b" href="https://mipaneldevida.web.app/">Ir a la nueva dirección</a><p>Si la tenías en la pantalla de inicio, añádela otra vez desde la dirección nueva y quita la antigua.</p></div>
+<div id="sin" hidden><p>Usabas el panel sin cuenta, así que tus datos están solo en este dispositivo. Este botón abre la dirección nueva y los lleva allí.</p><button class="b" id="lleva">Llevar mis datos</button></div>
+<p id="st" role="status"></p>
+<div id="copia" hidden><h2>Si algo no funciona</h2><p>Descarga una copia. En la dirección nueva, restáurala desde Ajustes, en «Copia de seguridad». Si usabas la app desde la pantalla de inicio de un iPhone, hazlo así.</p><button class="lk" id="baja">Descargar una copia</button><p>Aquí no se borra nada: tus datos siguen en este dispositivo.</p></div>
+<noscript><p>Abre <a href="https://mipaneldevida.web.app/">mipaneldevida.web.app</a>.</p></noscript>
+</main><script src="mudanza.js"></script></body></html>
